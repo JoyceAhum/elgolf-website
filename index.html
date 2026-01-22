@@ -1,19 +1,597 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="es">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <link rel="icon" type="image/png" href="logo2024ELGOLF-Czy6Sm27.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Centro de Español El Golf - Enseñanza de idiomas de calidad en Montevideo, Uruguay" />
-    <meta name="keywords" content="español, idiomas, cursos, DELE, SIELE, Montevideo" />
-    <title>El Golf Enseñanza de Idiomas - Aprende Español de manera efectiva</title>
+    <meta name="description" content="El Golf Enseñanza de Idiomas - Centro examinador oficial DELE y SIELE, especializado en la enseñanza del español como lengua extranjera. Ofrecemos programas personalizados, cursos de preparación para exámenes oficiales y formación - perfeccionamiento de instructores de español." />
+    <meta name="keywords" content="español, idiomas, cursos, DELE, SIELE, Instituto Cervantes, certificación, Chile" />
+    <title>El Golf - Enseñanza de Idiomas</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@400;600;700&display=swap" rel="stylesheet">
-    <script type="module" crossorigin src="/assets/index-DLas3xIt.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-DNQjT5Uj.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
   </head>
   <body>
-    <div id="root"></div>
+    <div class="min-h-screen">
+      <!-- Header -->
+      <header class="header">
+        <div class="container header-content">
+          <div class="logo-section" onclick="scrollToSection('hero')">
+            <img src="logo2024ELGOLF-Czy6Sm27.png" alt="El Golf" class="logo">
+            <div class="brand-text">
+              <span class="brand-name">El Golf</span>
+              <span class="brand-tagline">Enseñanza de Idiomas</span>
+            </div>
+          </div>
+          <nav class="nav" id="nav-menu">
+            <button class="nav-link" onclick="scrollToSection('servicios')">Servicios</button>
+            <button class="nav-link" onclick="scrollToSection('cursos')">Cursos</button>
+            <button class="nav-link" onclick="scrollToSection('certificaciones')">Certificaciones</button>
+            <button class="nav-link" onclick="scrollToSection('niveles')">Niveles</button>
+            <button class="nav-link" onclick="scrollToSection('contacto')">Contacto</button>
+          </nav>
+          <button class="mobile-menu-btn" onclick="toggleMenu()">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </header>
+
+      <!-- Hero Section -->
+      <section class="hero" id="hero">
+        <div class="hero-decorations">
+          <div class="hero-circle hero-circle-1"></div>
+          <div class="hero-circle hero-circle-2"></div>
+          <div class="hero-circle hero-circle-3"></div>
+        </div>
+        <div class="hero-content">
+          <div class="hero-badges">
+            <span class="hero-badge">Centro Examinador DELE</span>
+            <span class="hero-badge">Centro Examinador SIELE</span>
+          </div>
+          <h1>El Golf Enseñanza de Idiomas</h1>
+          <p class="hero-subtitle">Programas personalizados para todos los niveles</p>
+          <p class="hero-description">Centro especializado en la enseñanza del español como lengua extranjera. Ofrecemos cursos personalizados, preparación para certificaciones oficiales y formación de instructores con metodología innovadora.</p>
+          <div class="hero-buttons">
+            <button class="btn btn-primary" onclick="scrollToSection('cursos')">Ver Cursos</button>
+            <button class="btn btn-accent" onclick="scrollToSection('contacto')">Solicitar Información</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Why Choose Us Section -->
+      <section class="why-us" id="servicios">
+        <div class="container">
+          <h2 class="section-title">¿Por qué elegir El Golf?</h2>
+          <p class="section-subtitle">Descubre nuestra amplia gama de programas y servicios diseñados para satisfacer todas tus necesidades de aprendizaje del español, tanto en contextos cotidianos como especializados (negocios, académico, médico, etc.)</p>
+
+          <div class="features-grid">
+            <div class="feature-card">
+              <div class="feature-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+              </div>
+              <h3>Centro examinador oficial DELE y SIELE</h3>
+              <p>Certificaciones reconocidas internacionalmente, avaladas por el Instituto Cervantes</p>
+            </div>
+            <div class="feature-card">
+              <div class="feature-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+              </div>
+              <h3>Profesoras altamente calificadas</h3>
+              <p>Instructoras certificadas con amplia experiencia en la enseñanza de ELE comunicativo y fines específicos</p>
+            </div>
+            <div class="feature-card">
+              <div class="feature-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+              </div>
+              <h3>Metodología Innovadora orientada a la acción</h3>
+              <p>Enfoque comunicativo con base gramatical - funcional, adaptado a las necesidades de cada estudiante en diversas situaciones comunicativas</p>
+            </div>
+            <div class="feature-card">
+              <div class="feature-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+              </div>
+              <h3>Horarios flexibles</h3>
+              <p>Programas adaptados a la disponibilidad, ritmo y preferencias de aprendizaje de cada estudiante</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Courses Section -->
+      <section class="courses" id="cursos">
+        <div class="container">
+          <h2 class="section-title">Nuestros Cursos de Español</h2>
+          <p class="section-subtitle">Ofrecemos una variedad de programas diseñados para satisfacer tus necesidades específicas de aprendizaje del español</p>
+
+          <div class="courses-grid">
+            <!-- Curso Individual -->
+            <div class="card course-card">
+              <div class="course-header">
+                <h3>Cursos Individuales de Español</h3>
+                <p>Clases personalizadas uno a uno con horarios flexibles</p>
+              </div>
+              <ul class="features-list">
+                <li>
+                  <svg class="check-icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                  Todos los niveles (A1-C2)
+                </li>
+                <li>
+                  <svg class="check-icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                  Horarios flexibles
+                </li>
+                <li>
+                  <svg class="check-icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                  Atención personalizada
+                </li>
+              </ul>
+              <p class="course-description">Nuestros cursos individuales ofrecen una experiencia de aprendizaje de español totalmente adaptada a ti. Ya sea que necesites mejorar tu fluidez, prepararte para un examen específico o simplemente aprender a tu propio ritmo, nuestras profesoras expertas te guiarán en cada paso.</p>
+              <button class="btn btn-primary" onclick="scrollToSection('contacto')">Más Información</button>
+            </div>
+
+            <!-- Curso Grupal -->
+            <div class="card course-card">
+              <div class="course-header">
+                <h3>Cursos Grupales de Español</h3>
+                <p>Aprende en grupo con metodología comunicativa</p>
+              </div>
+              <ul class="features-list">
+                <li>
+                  <svg class="check-icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                  Básico, Intermedio, Avanzado
+                </li>
+                <li>
+                  <svg class="check-icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                  6 horas/semana - 7 semanas por nivel
+                </li>
+                <li>
+                  <svg class="check-icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                  Metodología comunicativa
+                </li>
+              </ul>
+              <p class="course-description">Nuestros cursos grupales están diseñados para fomentar la interacción y el aprendizaje colaborativo. Con grupos reducidos, garantizamos una participación activa y un seguimiento cercano por parte de nuestras profesoras.</p>
+              <button class="btn btn-primary" onclick="scrollToSection('contacto')">Más Información</button>
+            </div>
+
+            <!-- Preparación DELE -->
+            <div class="card course-card course-card-dele">
+              <div class="course-header">
+                <h3>Preparación DELE</h3>
+                <p>Preparación específica para exámenes DELE</p>
+              </div>
+              <ul class="features-list">
+                <li>
+                  <svg class="check-icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                  Todos los niveles (A1-C2)
+                </li>
+                <li>
+                  <svg class="check-icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                  Diploma internacional emitido por el Instituto Cervantes
+                </li>
+                <li>
+                  <svg class="check-icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                  Exámenes simulados
+                </li>
+              </ul>
+              <p class="course-description">Prepara y obtén el Diploma de Español como Lengua Extranjera, la única certificación oficial del Instituto Cervantes con vigencia indefinida y reconocida internacionalmente.</p>
+              <button class="btn btn-primary" onclick="scrollToSection('contacto')">Más Información</button>
+            </div>
+
+            <!-- Preparación SIELE -->
+            <div class="card course-card course-card-siele">
+              <div class="course-header">
+                <h3>Preparación SIELE</h3>
+                <p>Preparación para certificación digital SIELE</p>
+              </div>
+              <ul class="features-list">
+                <li>
+                  <svg class="check-icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                  Examen de español en una escala del A1 al C1 del MCER
+                </li>
+                <li>
+                  <svg class="check-icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                  Certificación digital con reconocimiento internacional y vigencia de cinco años
+                </li>
+                <li>
+                  <svg class="check-icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                  Resultados en 3 semanas
+                </li>
+              </ul>
+              <p class="course-description">El SIELE es un examen multinivel que certifica el grado de dominio del español a través de medios electrónicos. Ideal para quienes necesitan una certificación rápida con validez internacional.</p>
+              <button class="btn btn-primary" onclick="scrollToSection('contacto')">Más Información</button>
+            </div>
+
+            <!-- Español Básico -->
+            <div class="card course-card">
+              <div class="course-header">
+                <h3>Español Básico</h3>
+                <p>Español "de emergencia" orientado a la comunicación elemental cotidiana en contexto de inmersión</p>
+              </div>
+              <ul class="features-list">
+                <li>
+                  <svg class="check-icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                  Niveles A1-A2
+                </li>
+                <li>
+                  <svg class="check-icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                  Comunicación básica
+                </li>
+                <li>
+                  <svg class="check-icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                  Metodología enfocada hacia la comunicación efectiva en situaciones comunicativas limitadas (ámbito cotidiano)
+                </li>
+              </ul>
+              <button class="btn btn-primary" onclick="scrollToSection('contacto')">Más Información</button>
+            </div>
+
+            <!-- Español Intermedio -->
+            <div class="card course-card">
+              <div class="course-header">
+                <h3>Español Intermedio</h3>
+                <p>Consolidación de habilidades comunicativas básicas y perfeccionamiento comunicativo estratégico en situaciones comunicativas frecuentes en los ámbitos cotidiano, laboral y/o académico.</p>
+              </div>
+              <ul class="features-list">
+                <li>
+                  <svg class="check-icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                  Niveles B1-B2
+                </li>
+                <li>
+                  <svg class="check-icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                  Independencia lingüística
+                </li>
+                <li>
+                  <svg class="check-icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                  Metodología orientada a la resolución de problemas comunicativos en español para alcanzar el dominio independiente.
+                </li>
+              </ul>
+              <button class="btn btn-primary" onclick="scrollToSection('contacto')">Más Información</button>
+            </div>
+
+            <!-- Español Avanzado -->
+            <div class="card course-card">
+              <div class="course-header">
+                <h3>Español Avanzado</h3>
+                <p>Perfeccionamiento y dominio fluido del idioma</p>
+              </div>
+              <ul class="features-list">
+                <li>
+                  <svg class="check-icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                  Niveles C1-C2
+                </li>
+                <li>
+                  <svg class="check-icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                  Fluidez nativa en contexto sociocultural chileno
+                </li>
+                <li>
+                  <svg class="check-icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                  Metodología orientada al perfeccionamiento de habilidades y conocimientos específicos del español en un contexto de dominio y control elevado de su uso en situaciones comunicativas complejas.
+                </li>
+              </ul>
+              <button class="btn btn-primary" onclick="scrollToSection('contacto')">Más Información</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Certifications Section -->
+      <section class="certifications" id="certificaciones">
+        <div class="container">
+          <h2 class="section-title">Certificaciones Oficiales</h2>
+          <p class="section-subtitle">Como centro examinador oficial, ofrecemos las certificaciones más prestigiosas del español como lengua extranjera</p>
+
+          <div class="certifications-grid">
+            <!-- DELE -->
+            <div class="card cert-card">
+              <div class="cert-badge">Centro Oficial</div>
+              <h3>Centro Examinador DELE</h3>
+              <p class="cert-subtitle">Diplomas de Español como Lengua Extranjera</p>
+              <p class="cert-description">Somos centro examinador oficial del Instituto Cervantes para los exámenes DELE, la certificación más prestigiosa del español. El DELE acredita de manera indefinida tu nivel de español y es reconocido internacionalmente por instituciones educativas y empresas.</p>
+              <div class="cert-features">
+                <div class="cert-feature">
+                  <span class="cert-dot"></span>
+                  <span>Certificación oficial del Instituto Cervantes</span>
+                </div>
+                <div class="cert-feature">
+                  <span class="cert-dot"></span>
+                  <span>Validez permanente</span>
+                </div>
+                <div class="cert-feature">
+                  <span class="cert-dot"></span>
+                  <span>Cursos de preparación específicos disponibles</span>
+                </div>
+              </div>
+              <div class="levels">
+                <p class="levels-label">Niveles disponibles:</p>
+                <div class="levels-badges">
+                  <span class="level-badge">A1</span>
+                  <span class="level-badge">A2</span>
+                  <span class="level-badge">B1</span>
+                  <span class="level-badge">B2</span>
+                  <span class="level-badge">C1</span>
+                  <span class="level-badge">C2</span>
+                </div>
+              </div>
+              <div class="cert-buttons">
+                <button class="btn btn-primary" onclick="scrollToSection('contacto')">Inscribirse</button>
+                <button class="btn btn-outline" onclick="scrollToSection('contacto')">Curso de Preparación</button>
+              </div>
+            </div>
+
+            <!-- SIELE -->
+            <div class="card cert-card">
+              <div class="cert-badge cert-badge-siele">Centro Oficial</div>
+              <h3>Centro Examinador SIELE</h3>
+              <p class="cert-subtitle">Servicio Internacional de Evaluación de la Lengua Española</p>
+              <p class="cert-description">El SIELE es un examen multinivel que certifica el grado de dominio del español a través de medios electrónicos. Es ideal para quienes necesitan una certificación rápida, con validez y reconocimiento internacional.</p>
+              <div class="cert-features">
+                <div class="cert-feature">
+                  <span class="cert-dot cert-dot-siele"></span>
+                  <span>Multinivel progresivo desde A1 a C1</span>
+                </div>
+                <div class="cert-feature">
+                  <span class="cert-dot cert-dot-siele"></span>
+                  <span>Certificado digital con validez de 5 años</span>
+                </div>
+                <div class="cert-feature">
+                  <span class="cert-dot cert-dot-siele"></span>
+                  <span>Resultados en 3 semanas</span>
+                </div>
+              </div>
+              <div class="levels">
+                <p class="levels-label">Niveles disponibles:</p>
+                <div class="levels-badges">
+                  <span class="level-badge">A1</span>
+                  <span class="level-badge">A2</span>
+                  <span class="level-badge">B1</span>
+                  <span class="level-badge">B2</span>
+                  <span class="level-badge">C1</span>
+                </div>
+              </div>
+              <div class="cert-buttons">
+                <button class="btn btn-accent" onclick="scrollToSection('contacto')">Inscribirse</button>
+                <button class="btn btn-outline" onclick="scrollToSection('contacto')">Más Información SIELE</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Comparison Section -->
+          <div class="comparison-section">
+            <h3 class="comparison-title">¿Cuál es la diferencia entre DELE y SIELE?</h3>
+            <div class="comparison-grid">
+              <div class="comparison-card">
+                <h4 class="comparison-header dele">DELE</h4>
+                <ul class="comparison-list">
+                  <li>Evaluación integral de las habilidades comunicativas en cada nivel MCER</li>
+                  <li>Certificación indefinida</li>
+                  <li>Reconocido por el Instituto Cervantes</li>
+                  <li>Examen presencial completo en fechas establecidas</li>
+                </ul>
+              </div>
+              <div class="comparison-card">
+                <h4 class="comparison-header siele">SIELE</h4>
+                <ul class="comparison-list">
+                  <li>Evaluación progresiva multinivel A1-C1 MCER</li>
+                  <li>Certificación válida por 5 años</li>
+                  <li>Resultados en 3 semanas</li>
+                  <li>Examen digital con modalidades flexibles: SIELE GLOBAL o por bloques de habilidades CL-CA-EIE-EIO</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Levels Section -->
+      <section class="levels-section" id="niveles">
+        <div class="container">
+          <h2 class="section-title">Estructura de Niveles Académicos</h2>
+          <p class="section-subtitle">Nuestros programas siguen el Marco Común Europeo de Referencia para las Lenguas (MCER)</p>
+
+          <div class="levels-grid">
+            <div class="level-card level-a1">
+              <div class="level-header">
+                <span class="level-badge-large">A1</span>
+                <h3>Acceso</h3>
+              </div>
+              <p>Comprende y utiliza expresiones cotidianas de uso muy frecuente</p>
+            </div>
+            <div class="level-card level-a2">
+              <div class="level-header">
+                <span class="level-badge-large">A2</span>
+                <h3>Plataforma</h3>
+              </div>
+              <p>Comunica tareas simples y describe aspectos de su entorno</p>
+            </div>
+            <div class="level-card level-b1">
+              <div class="level-header">
+                <span class="level-badge-large">B1</span>
+                <h3>Umbral</h3>
+              </div>
+              <p>Comprende los puntos principales de textos claros sobre temas conocidos</p>
+            </div>
+            <div class="level-card level-b2">
+              <div class="level-header">
+                <span class="level-badge-large">B2</span>
+                <h3>Avanzado</h3>
+              </div>
+              <p>Puede relacionarse con hablantes nativos con fluidez y naturalidad</p>
+            </div>
+            <div class="level-card level-c1">
+              <div class="level-header">
+                <span class="level-badge-large">C1</span>
+                <h3>Dominio</h3>
+              </div>
+              <p>Comprende una amplia variedad de textos extensos y con cierto nivel de exigencia</p>
+            </div>
+            <div class="level-card level-c2">
+              <div class="level-header">
+                <span class="level-badge-large">C2</span>
+                <h3>Maestría</h3>
+              </div>
+              <p>Comprende con facilidad prácticamente todo lo que oye o lee</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- About / Mission Section -->
+      <section class="about" id="nosotros">
+        <div class="container">
+          <div class="about-content">
+            <div class="about-text">
+              <h2>Nuestra Misión</h2>
+              <p>Facilitar el aprendizaje del español como lengua extranjera a través de metodologías innovadoras, programas personalizados y certificaciones oficiales, promoviendo el intercambio cultural y la comunicación efectiva.</p>
+              <p>Nuestro equipo está apasionado por compartir la riqueza del idioma español con estudiantes de todo el mundo.</p>
+
+              <div class="about-highlights">
+                <div class="highlight">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                  <span>Conoce estudiantes de todo el mundo</span>
+                </div>
+                <div class="highlight">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                  <span>Habla español desde el primer día</span>
+                </div>
+                <div class="highlight">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+                  <span>Acceso a recursos exclusivos</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section class="contact" id="contacto">
+        <div class="container">
+          <h2 class="section-title">Contacto</h2>
+          <p class="section-subtitle">¿Tienes preguntas? Nos encantaría escucharte</p>
+
+          <div class="contact-content">
+            <div class="contact-info">
+              <h3>Información de contacto</h3>
+              <div class="info-item">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                <div>
+                  <h4>Email</h4>
+                  <p>jahumada@idiomaselgolf.com</p>
+                </div>
+              </div>
+              <div class="info-item">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>
+                <div>
+                  <h4>Ubicación</h4>
+                  <p>Providencia, Santiago de Chile</p>
+                </div>
+              </div>
+            </div>
+
+            <form class="contact-form" id="contact-form" method="POST" name="contact" data-netlify="true" netlify-honeypot="bot-field">
+              <input type="hidden" name="form-name" value="contact">
+              <p class="hidden" style="display:none;">
+                <label>No llenar: <input name="bot-field"></label>
+              </p>
+              <div class="form-group">
+                <label for="nombre">Nombre Completo *</label>
+                <input type="text" id="nombre" name="nombre" required>
+              </div>
+              <div class="form-group">
+                <label for="email">Email *</label>
+                <input type="email" id="email" name="email" required>
+              </div>
+              <div class="form-group">
+                <label for="telefono">Teléfono</label>
+                <input type="tel" id="telefono" name="telefono">
+              </div>
+              <div class="form-group">
+                <label for="asunto">Asunto</label>
+                <select id="asunto" name="asunto">
+                  <option value="Información sobre cursos">Información sobre cursos</option>
+                  <option value="Exámenes DELE">Exámenes DELE</option>
+                  <option value="Exámenes SIELE">Exámenes SIELE</option>
+                  <option value="Formación de instructores">Formación de instructores</option>
+                  <option value="Otro">Otro</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="mensaje">Mensaje *</label>
+                <textarea id="mensaje" name="mensaje" required></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary">Enviar Mensaje</button>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <!-- Footer -->
+      <footer class="footer">
+        <div class="container">
+          <div class="footer-content">
+            <div class="footer-section">
+              <div class="footer-logo">
+                <img src="logo2024ELGOLF-Czy6Sm27.png" alt="El Golf" class="footer-logo-img">
+                <div>
+                  <h4>El Golf</h4>
+                  <p>Enseñanza de Idiomas</p>
+                </div>
+              </div>
+              <p class="footer-description">Centro especializado en la enseñanza del español como lengua extranjera con certificaciones oficiales DELE y SIELE.</p>
+            </div>
+            <div class="footer-section">
+              <h4>Enlaces Rápidos</h4>
+              <ul>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#cursos">Cursos</a></li>
+                <li><a href="#certificaciones">Certificaciones</a></li>
+                <li><a href="#niveles">Niveles</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+              </ul>
+            </div>
+            <div class="footer-section">
+              <h4>Certificaciones</h4>
+              <ul>
+                <li><a href="#certificaciones">DELE</a></li>
+                <li><a href="#certificaciones">SIELE</a></li>
+              </ul>
+            </div>
+            <div class="footer-section">
+              <h4>Contacto</h4>
+              <p>Email: jahumada@idiomaselgolf.com</p>
+              <p>Chile</p>
+            </div>
+          </div>
+          <div class="footer-bottom">
+            <p>&copy; 2026 El Golf Enseñanza de Idiomas. Todos los derechos reservados.</p>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <script>
+      // Smooth scroll to section
+      function scrollToSection(sectionId) {
+        const element = document.getElementById(sectionId);
+        if (element) {
+          element.scrollIntoView({ behavior: 'smooth' });
+        }
+        // Close mobile menu if open
+        document.getElementById('nav-menu').classList.remove('active');
+      }
+
+      // Toggle mobile menu
+      function toggleMenu() {
+        document.getElementById('nav-menu').classList.toggle('active');
+      }
+
+      // Handle form submission - Netlify Forms handles this automatically
+      // This is just for the success message
+      document.getElementById('contact-form').addEventListener('submit', function(e) {
+        // Let Netlify handle the form submission
+        // The form will redirect to a thank you page or show success
+      });
+    </script>
   </body>
 </html>
